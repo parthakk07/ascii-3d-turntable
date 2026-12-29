@@ -2,7 +2,7 @@
 
 Turn any word, year, logo PNG, or photo into a shaded 3D ASCII turntable animation and seamless looping MP4.
 
-![A 3D helicopter made of ASCII characters spinning on a turntable](assets/demo.gif)
+![A 3D helicopter made of ASCII characters spinning on a turntable](assets/helicopter.gif)
 
 ## Install
 
